@@ -15,9 +15,9 @@ Men nu er der gået 3 måneder og det viser sig efter test, at det faktisk er me
 
 Tobias har behandlingsprogrammet "Tobias' underlige program", som har projektnavnet "TSC". TSC har 3 moduler:
 
-* 1: Alkohol er god terapi
-* 2: Få mindre styr på dine tanker
-* 3: Jeg er træt af at høre på komikere udtale sig om ting de ikke aner noget om (Ja, især dig Brian Mørk)
+* Alkohol er god terapi
+* Få mindre styr på dine tanker
+* Jeg er træt af at høre på komikere udtale sig om ting de ikke aner noget om (Ja, især dig Brian Mørk)
 
 Tobias kan godt lide at give sine moduler meget lange titler, fordi han ikke ved bedre. De 3 moduler har derfor indefor Tobias' eget system fået nogle kortere titler: Alkohol, tanker, udtale. 
 
