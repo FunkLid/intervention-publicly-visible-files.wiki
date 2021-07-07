@@ -13,3 +13,21 @@ Men nu er der gået 3 måneder og det viser sig efter test, at det faktisk er me
 
 ### Et eksempel på god navngivning
 
+Tobias har behandlingsprogrammet "Tobias' underlige program", som har projektnavnet "TSC". TSC har 3 moduler:
+
+1: Alkohol er god terapi
+2: Få mindre styr på dine tanker
+3: Jeg er træt af at høre på komikere udtale sig om ting de ikke aner noget om (Ja, især dig Brian Mørk)
+
+Tobias kan godt lide at give sine moduler meget lange titler, fordi han ikke ved bedre. De 3 moduler har derfor indefor Tobias' eget system fået nogle kortere titler: Alkohol, tanker, udtale. 
+
+Tobias opretter de 3 mouler på selve platform og giver dem de korte titler som systemtitel og de lange som overskrift indenfor modulet. Tobias ved, at systemtitlens navn bare skal hjælpe ham selv med at holde styr på modulet imens selve overskriften er den patienter ser. 
+Men Tobias har inden han har færdiggjort det første program allerede fået en million ideer til nye behandlingsprogrammer, fordi hans hoved ikke har en stopklods og det første program er ikke så lovende som han troede. Hans patienter har det ikke så godt, så han laver et nyt program for at give dem behandling for det første program. 
+Men han er snedig og beslutter sig derfor for at alle modulerne, som hører til det første behandlingsprogram i systemtitlen skal have præfixet "TSC", som er det korte, interne projektnavn, som alligevel ikke er offentligt. Så det første modul i program 1 hedder nu i systemtitlen "TSC-alkohol. Tobias har valgt ikke at lave mellemrum på siderne af bindestregen, fordi han kender sig selv og ved, at han kommer til at glemme mellemrummene alligvel. Han opererer heller ikke med blokbogstaver i systemtitlen, fordi det kan han ikke administrere, når han laver behandlingsprogrammer imens han er påvirket. 
+ 
+Det viser sig at være en god ide, fordi senere kan Tobias bare søge på "TSC" efter content type "moduler", og så ved han, at det kun er modulerne for det første program, der dukker op. Hvis Tobias ikke havde 2 programmer liggende på den samme underside, så kunne han have undladet præfixet, for så giver det sig selv, at alle moduler hører til det program. Men i det her tilfælde, hvor der er flere programmer giver det mening. 
+
+Når Tobias laver modulsider til sine 3 moduler, så bibeholder han navnet for modulet og forlængere det bare med "-side-x", hvor x er sidetallet. Tobias vil gerne lave deskriptive systyemtitler til alle 300 sider i programmet, men det bliver simpelthen for meget arbejde og kommer næsten til at gøre det sværere at finde rundt i. 
+Så side 1 i modul 1 (TSC-alkohol) kommer til at hedde "TSC-alkohol-side-1"
+
+
