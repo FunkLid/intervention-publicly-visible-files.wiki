@@ -1,5 +1,13 @@
 # Code Snippets
 
+### Links
+
+Href-attribut er adressen, som linket skal gå til. Hvis link skal åbne i en ny fane kan man sætte target-attributen til "_blank". Hvis det er lige meget, så undlad den.
+
+```html
+<a href="" target="_blank"></a>
+```
+
 ### Indsæt billede
 
 Src-attributen på img-tagget peger til den rå sti i repo'et.
