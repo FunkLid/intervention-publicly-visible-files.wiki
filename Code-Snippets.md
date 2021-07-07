@@ -1,5 +1,19 @@
 # Code Snippets
 
+### Brødtekst
+
+```html
+<p>Her er en smule brødtekst</p>
+```
+
+```html
+<p>Her er en smule brødtekst og noget skrevet med <b>fed</b></p>
+```
+
+```html
+<p>Her er en smule brødtekst med et linjebrud <br/>midt i det hele</p>
+```
+
 ### Links
 
 Href-attribut er adressen, som linket skal gå til. Hvis link skal åbne i en ny fane kan man sætte target-attributen til "_blank". Hvis det er lige meget, så undlad den.
