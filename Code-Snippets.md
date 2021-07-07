@@ -1,5 +1,13 @@
 # Code Snippets
 
+### Indsæt billede
+
+Src-attributen på img-tagget peger til den rå sti i repo'et.
+
+```html
+<img src=""/>
+```
+
 ### Placeholders i tekstfelter
 
 ```html
