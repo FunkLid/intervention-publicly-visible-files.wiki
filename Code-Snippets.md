@@ -11,6 +11,10 @@
 ```
 
 ```html
+<p>Her er en smule brødtekst og noget skrevet kursiv <i>fed</i></p>
+```
+
+```html
 <p>Her er en smule brødtekst med et linjebrud <br/>midt i det hele</p>
 ```
 
