@@ -28,7 +28,8 @@ Href-attribut er adressen, som linket skal gå til. Hvis link skal åbne i en ny
 
 ### Indsæt billede
 
-Src-attributen på img-tagget peger til den rå sti i repo'et.
+Src-attributen på img-tagget peger til den rå sti i dette repository, hvor filen ligger.
+For at få den "rå"-adresse skal man klikke download for et billede. Man skal klikke RAW-knappen, hvis det er en svg-fil.
 
 ```html
 <img src=""/>
