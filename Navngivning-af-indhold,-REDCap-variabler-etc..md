@@ -10,7 +10,7 @@ Tobias har behandlingsprogrammet med navnet Mit Behandlingsprogram. Programmet h
 Men nu er der gået 3 måneder og det viser sig efter test, at det faktisk er mere optimalt, at modul 1 bytter plads med modul 2, og at modul 3 bytter på plads med modul 4. Og så har vi problemet. For nu har modul 1 faktisk titlen og symstemtitlen modul 2 og modul 2 har faktisk titlen og systemtitlen modul 1. Det samme med modul 3 og 4. Nu begynder det at blive ekstremt svært at holde styr på, hvad der ligger hvor, fordi der er en sammensmeltning af navnet på modulet og en rækkefølge, som skal være fleksibel og uafhængig fra navnene. Og problemet bliver faktisk værre. For det samme gør sig gældende for REDCap, hvor han har brugt samme system. 
 3 mdr senere sidder Tobias i sin lejlighed og bruger variablen "modul_1_side_4_øvelse_3" på selve Modul 2 Side 2 Øvelse 1. Navngivningen er gået galt, og han kan ikke finde rundt i noget længere.
 
-#### Derfor: Giv meget gerne moduler en deskriptiv systemtitel. "Modul 4" er ikke særlig deskriptivt. "Min fysiske energi" er til gengæld nemt at huske og har forbindelse direkte til indholdet af selve modulet.   
+#### Derfor: Giv meget gerne moduler en deskriptiv systemtitel. "Modul 4" er ikke særlig deskriptivt. "Min fysiske energi" er til gengæld nemt at huske og har forbindelse direkte til indholdet af selve modulet. Det kan også nemt laves om til en kortfattet systemtitel som f.eks. "energi", "fysisk" eller lign. som er kortfattet, men deskriptivt alligevel. 
 
 ### Et eksempel på god navngivning
 
