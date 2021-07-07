@@ -1,5 +1,20 @@
 # Code Snippets
 
+### Overskrifter
+
+Kun 1 h1 for en side! h4, h5 og h6 er som regel unødvendige. Lad være med at få overskriften til at stå med fed med b-tagget. Det er unødvendigt, da den allerede står med fed. 
+Husk at være konsistent med brugen af overskrifter på siden. Se evt. punktet "Gode regler for indhold". 
+
+```html
+<h1>Her er overskriften på hele siden. Der findes kun 1 af dem</h1>
+```
+```html
+<h2>Her er en underoverskrift. Der kan være flere af mig</h2>
+```
+```html
+<h3>Her er en under-underoverskrift</h3>
+```
+
 ### Brødtekst
 
 ```html
