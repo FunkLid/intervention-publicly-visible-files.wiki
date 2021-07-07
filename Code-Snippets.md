@@ -26,7 +26,7 @@ Husk at være konsistent med brugen af overskrifter på siden. Se evt. punktet "
 ```
 
 ```html
-<p>Her er en smule brødtekst og noget skrevet kursiv <i>fed</i></p>
+<p>Her er en smule brødtekst og noget skrevet kursiv <i>kursiv</i></p>
 ```
 
 ```html
