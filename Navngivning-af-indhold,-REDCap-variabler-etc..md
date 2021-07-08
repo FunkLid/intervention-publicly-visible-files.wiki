@@ -16,11 +16,11 @@ Men nu er der gået 3 måneder og det viser sig efter test, at det faktisk er me
 
 Tobias har behandlingsprogrammet "Tobias' underlige program", som har projektnavnet "TSC". TSC har 3 moduler:
 
-* Alkohol er god terapi
+* Øl er god terapi
 * Få mindre styr på dine tanker
-* Jeg er træt af at høre på komikere udtale sig om ting de ikke aner noget om (Ja, især dig Brian Mørk)
+* Internetbehandling bliver en politik spareøvelse
 
-Tobias kan godt lide at give sine moduler meget lange titler, fordi han ikke ved bedre. De 3 moduler har derfor indenfor Tobias' eget system fået nogle kortere titler: Alkohol, tanker, udtale. 
+Tobias kan godt lide at give sine moduler meget lange titler, fordi han ikke ved bedre. De 3 moduler har derfor indenfor Tobias' eget system fået nogle kortere titler: Alkohol, tanker, internetbehandling. 
 
 Tobias opretter de 3 moduler på selve platformen under "Indhold" og "Add Content" og giver dem de korte titler som systemtitel og de lange som overskrift indenfor modulet. Tobias ved, at systemtitlens navn bare skal hjælpe ham selv med at holde styr på modulet imens selve overskriften er den patienter ser. 
 
