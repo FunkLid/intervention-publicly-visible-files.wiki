@@ -35,3 +35,11 @@ Så side 1 i modul 1 (TSC-alkohol) kommer til at hedde "TSC-alkohol-side-1" i sy
 "TSC" er deskriptivt nok præfix til at identificere det enkelte program og "alkohol" er deskriptivt og kort nok til at man både kan kende modulet og skrive det hurtigt. 
 
 #### Ok, ok, men hvad gør han så for at sikre, at variablerne er navngivet fornuftigt, og at det senere er til at finde rundt i?
+
+I forlængelse af det ovenstående eksempel er der allerede et navngivningssystem på plads på platformen og nu er det mere ligetil at lave REDCap variabler, som afspejler den form. F.eks. hvis der i det første modul "TSC-alkohol" på side 3 er 2 tekstfelter, så kunne selve instrumentet hedde "TSC-alkohol", så det er et instrument, som indeholder alle variabler for det modulet og det andet tekstfelt kunne som variabelnavn hedde "TSC-alkohol-side_3_felt_2". Ja, man kunne udelade programnavn og modulnavn som præfix. Men det er rart at have et variabelnavn, som man kan placere helt præcist alene udfra det navn. 
+
+#### Ok, men der er kæmpstort monster af et spørgeskema midt inde i et modul, og hvis jeg følger de her regler, så bliver instrument et monster med over 100 variabler, hvoraf skemaet udgør de 60 af dem?
+
+I disse tilfælde kan man med fordel oprette et instrument, som udelukkende er den øvelse. F.eks. et instrument, der hedder "programnavn-modulnavn-øvelsesnavn". I virkeligheden burde alle øvelser som hovedregel altid være separate instrumenter, og det ville gøre arbejdet med variabler lettere. Men det er noget vi arbejder på at lave lige nu, og det er meget komplekst. Hvad definerer en øvelse i et program? Og hvor meget kan man antage om den øvelse? Det er noget vi arbejder på ved at lave en ny "Content type" i vores system, som kan håndtere det. 
+
+#### REDCap advarer som regel, hvis variabelnavne går over 26 tegn. Det kan vores system godt håndtere, så advarslen kan ignoreres. Det er vigtigere, at navnet er deskriptivt. Prøv at gøre det så kort som muligt uden at det indebærer forkortelser, som man kan være i tvivl om, hvad står for. 
